@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trinity-planner"
+version = "0.1.0"
+description = "Plan and verify AI handoffs locally across Antigravity, Claude Code, Codex and custom tools."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["Markdown>=3.6,<4"]
+keywords = ["agent-skills", "handoff", "codex", "claude-code", "antigravity"]
+classifiers = ["Development Status :: 4 - Beta", "Programming Language :: Python :: 3"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.12,<2"]
+
+[project.scripts]
+trinity-ai = "trinity_planner.cli:main"
+
+[tool.setuptools.package-data]
+trinity_planner = ["guides/*.md", "web/*", "skill/*.md", "defaults.json"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

@@ -1,0 +1,6 @@
+include README.id.md CHANGELOG.md CONTRIBUTING.md SECURITY.md THIRD_PARTY.md
+recursive-include docs *.md *.png
+recursive-include tools *.py
+recursive-include skills *.md
+recursive-include tests *.py
+global-exclude *.py[cod]

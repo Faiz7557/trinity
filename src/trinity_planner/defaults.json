@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "providers": {
+    "agy": {
+      "name": "Antigravity",
+      "plan": "Unspecified",
+      "commands": [
+        "agy",
+        "antigravity"
+      ],
+      "enabled": true,
+      "review": true,
+      "focus": [
+        "research",
+        "creative",
+        "business"
+      ],
+      "domains": [
+        "code",
+        "research",
+        "data",
+        "business",
+        "creative",
+        "knowledge",
+        "automation"
+      ]
+    },
+    "claude": {
+      "name": "Claude Code",
+      "plan": "Unspecified",
+      "commands": [
+        "claude"
+      ],
+      "enabled": true,
+      "review": true,
+      "focus": [
+        "research",
+        "business",
+        "knowledge",
+        "creative",
+        "automation"
+      ],
+      "domains": [
+        "code",
+        "research",
+        "data",
+        "business",
+        "creative",
+        "knowledge",
+        "automation"
+      ]
+    },
+    "codex": {
+      "name": "Codex",
+      "plan": "Unspecified",
+      "commands": [
+        "codex"
+      ],
+      "enabled": true,
+      "review": true,
+      "focus": [
+        "code",
+        "data",
+        "automation",
+        "knowledge"
+      ],
+      "domains": [
+        "code",
+        "research",
+        "data",
+        "business",
+        "creative",
+        "knowledge",
+        "automation"
+      ]
+    }
+  }
+}
