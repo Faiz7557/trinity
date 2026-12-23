@@ -8,7 +8,7 @@ TRINITY membantu Anda memilih pembagian kerja antara Antigravity, Claude Code, C
 
 ## Jalankan dari salinan repositori
 
-Gunakan Python 3.11 atau lebih baru. Buka terminal di folder utama repositori. Buat virtual environment dengan `python -m venv .venv`. Aktifkan melalui `.venv\Scripts\Activate.ps1` di PowerShell atau `source .venv/bin/activate` di macOS dan Linux.
+Gunakan Python 3.11 atau lebih baru. Unduh [ZIP repositori](https://github.com/Faiz7557/trinity/archive/refs/heads/main.zip), ekstrak, lalu buka terminal di folder yang memuat `pyproject.toml`. Buat virtual environment dengan `python -m venv .venv`. Aktifkan melalui `.venv\Scripts\Activate.ps1` di PowerShell atau `source .venv/bin/activate` di macOS dan Linux.
 
 ```sh
 python -m pip install .
@@ -42,3 +42,7 @@ Mode `--only` mempertimbangkan AI yang Anda sebutkan meski aplikasinya tidak ter
 TRINITY menyusun rekomendasi dan instruksi serah terima. Anda tetap mengatur eksekusi di host dan menentukan data yang boleh dibagikan. Tidak ada pembacaan kredensial, pembelian kredit atau pemanggilan AI otomatis.
 
 Profil dan status disimpan di `~/.trinity-planner`. Dashboard biasa memakai contoh bawaan. Ekspor `--profile` menyertakan nama dan label paket pengguna. Simpan ekspor itu secara privat. Pelajari [kebijakan keamanan](SECURITY.md) dan [pengaturan MCP opsional](docs/mcp.md).
+
+## Lisensi
+
+Kode dan dokumentasi TRINITY menggunakan [lisensi MIT](LICENSE). Setiap font tetap mengikuti [lisensinya masing-masing](THIRD_PARTY.md).

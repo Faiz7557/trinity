@@ -2,7 +2,7 @@
 
 ## 0.1.0
 
-First public-edition candidate.
+First public edition under the MIT license.
 
 - Local planning for seven domains with optional strict status checks, low-quota fallback and configurable providers.
 - A portable skill with a manual workflow, plus opt-in per-host installation.

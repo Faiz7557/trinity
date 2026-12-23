@@ -36,9 +36,13 @@ def check(wheel):
             z.read("trinity_planner/skill/SKILL.md")
             == (ROOT / "skills/trinity-planner/SKILL.md").read_bytes()
         )
+        license_path = next(p for p in files if p.parts[1:] == ("licenses", "LICENSE"))
+        assert (
+            z.read(str(license_path)).splitlines() == (ROOT / "LICENSE").read_bytes().splitlines()
+        )
         for family in ("Outfit", "InstrumentSans", "DMMono"):
             assert b"Open Font License" in z.read(f"trinity_planner/web/{family}-OFL.txt")
-    print("Checked wheel layout, guide count, font licenses and skill parity.")
+    print("Checked wheel layout, guide count, MIT and font licenses, and skill parity.")
 
 
 if __name__ == "__main__":

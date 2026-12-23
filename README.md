@@ -18,9 +18,11 @@ With the default profile, Codex owns the change and Claude Code checks the origi
 
 ## Run it
 
-Use Python 3.11 or newer. Download the repository and open its root in a terminal. Start with a virtual environment.
+Use Python 3.11 or newer. Clone the repository and create a virtual environment.
 
 ```sh
+git clone https://github.com/Faiz7557/trinity.git
+cd trinity
 python -m venv .venv
 ```
 
@@ -76,3 +78,7 @@ Browse 24 connected guides, six prompt templates, and seven task domains. Follow
 Early release, version 0.1.0. Windows smoke tests and browser checks cover local behavior. Host integrations depend on the installed version and policies. The default roles are editable examples, with no provider ranking implied. This is an independent project with no affiliation to the named vendors.
 
 See [release notes](CHANGELOG.md) and [third-party notices](THIRD_PARTY.md).
+
+## License
+
+TRINITY code and documentation are released under the [MIT License](LICENSE). Bundled fonts retain their [individual licenses](THIRD_PARTY.md).

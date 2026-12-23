@@ -7,10 +7,16 @@ name = "trinity-planner"
 version = "0.1.0"
 description = "Plan and verify AI handoffs locally across Antigravity, Claude Code, Codex and custom tools."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
 requires-python = ">=3.11"
 dependencies = ["Markdown>=3.6,<4"]
 keywords = ["agent-skills", "handoff", "codex", "claude-code", "antigravity"]
 classifiers = ["Development Status :: 4 - Beta", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Repository = "https://github.com/Faiz7557/trinity"
+Issues = "https://github.com/Faiz7557/trinity/issues"
 
 [project.optional-dependencies]
 mcp = ["mcp>=1.12,<2"]
